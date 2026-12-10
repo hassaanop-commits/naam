@@ -1,0 +1,45 @@
+{"a": "Muhammad Nawaz Sharif", "b": "Mian Muhammad Nawaz Sharif", "same": true}
+{"a": "Shehbaz Sharif", "b": "Shahbaz Shareef", "same": true}
+{"a": "Asif Ali Zardari", "b": "آصف علی زرداری", "same": true}
+{"a": "Benazir Bhutto", "b": "Benazeer Bhutto", "same": true}
+{"a": "Mohammad Amir", "b": "Muhammad Aamir", "same": true}
+{"a": "Babar Azam", "b": "بابر اعظم", "same": true}
+{"a": "Sarfaraz Ahmed", "b": "Sarfraz Ahmad", "same": true}
+{"a": "Mohd. Rizwan s/o Abdul Ghafoor", "b": "Muhammad Rizwan S/O Abdul Ghafoor", "same": true}
+{"a": "Abdul Qadir", "b": "Abdulqadir", "same": true}
+{"a": "Malala Yousafzai", "b": "Malala Yousufzai", "same": true}
+{"a": "Syeda Fatima Zahra", "b": "Fatima Zahra", "same": true}
+{"a": "Ch. Pervaiz Elahi", "b": "Chaudhry Pervez Ilahi", "same": true}
+{"a": "Ghulam Mustafa", "b": "غلام مصطفی", "same": true}
+{"a": "Hafiz Saeed Ahmed", "b": "Saeed Ahmed", "same": true}
+{"a": "Abida Parveen", "b": "Abida Perveen", "same": true}
+{"a": "Rahat Fateh Ali Khan", "b": "Rahat Fatah Ali Khan", "same": true}
+{"a": "Atif Aslam", "b": "عاطف اسلم", "same": true}
+{"a": "Mahira Khan", "b": "Maahira Khan", "same": true}
+{"a": "Qamar Javed Bajwa", "b": "Qamar Javaid Bajwa", "same": true}
+{"a": "Shoaib Akhtar", "b": "Shoaib Akhter", "same": true}
+{"a": "Zaheer Abbas", "b": "Zahir Abbas", "same": true}
+{"a": "Ishaq Dar", "b": "Muhammad Ishaq Dar", "same": true}
+{"a": "Saqlain Mushtaq", "b": "ثقلین مشتاق", "same": true}
+{"a": "Waqar Younis", "b": "Waqar Yunus", "same": true}
+{"a": "Abdul Sattar Edhi", "b": "Abdus Sattar Edhi", "same": true}
+{"a": "Mohammad Amir", "b": "Mohammad Asif", "same": false}
+{"a": "Shoaib Akhtar", "b": "Shoaib Malik", "same": false}
+{"a": "Waqar Younis", "b": "Younis Khan", "same": false}
+{"a": "Abdul Qadir", "b": "Abdul Razzaq", "same": false}
+{"a": "Imran Nazir", "b": "Imran Farhat", "same": false}
+{"a": "Kamran Khan", "b": "Imran Khan", "same": false}
+{"a": "Saeed Ajmal", "b": "Saeed Anwar", "same": false}
+{"a": "Fakhar Zaman", "b": "Fakhar Alam", "same": false}
+{"a": "Hassan Ali", "b": "Hasan Raza", "same": false}
+{"a": "Azhar Ali", "b": "Azhar Mahmood", "same": false}
+{"a": "Misbah ul Haq", "b": "Inzamam ul Haq", "same": false}
+{"a": "Mohammad Hafeez", "b": "Mohammad Hasnain", "same": false}
+{"a": "Shadab Khan", "b": "Shahid Khan", "same": false}
+{"a": "Abdul Ghafoor s/o Karim", "b": "Abdul Ghafoor s/o Rahim", "same": false}
+{"a": "Nida Dar", "b": "Sidra Dar", "same": false}
+{"a": "Bisma Maroof", "b": "Bisma Khan", "same": false}
+{"a": "Ayesha Naseem", "b": "Ayesha Zafar", "same": false}
+{"a": "Sadia Iqbal", "b": "Saba Iqbal", "same": false}
+{"a": "Usman Shinwari", "b": "Usman Qadir", "same": false}
+{"a": "Hamid Mir", "b": "Ahmed Mir", "same": false}

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "naam"
+version = "0.1.0"
+description = "Match Pakistani names across spellings, Urdu and Roman script, initials, titles and s/o father names. For KYC, CRM dedup and record linkage."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Muhammad Hassaan"}]
+keywords = ["name-matching", "pakistan", "urdu", "roman-urdu", "kyc", "deduplication", "record-linkage", "fuzzy-matching"]
+
+[project.scripts]
+naam = "naam:main"
+
+[tool.setuptools]
+py-modules = ["naam"]
